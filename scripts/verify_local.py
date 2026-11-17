@@ -8,6 +8,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def main():
     py_files = sorted(ROOT.rglob('*.py'))
     for path in py_files:
+        if 'venv' in path.parts or '.venv' in path.parts:
+            continue
         ast.parse(path.read_text(encoding='utf-8'), filename=str(path))
     print(f'[PASS] Parsed {len(py_files)} Python source files')
     smoke()

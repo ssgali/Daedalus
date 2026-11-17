@@ -1,4 +1,4 @@
-# FAST-NUCES Agentic AI — SpaceMolt Seven-Day MAS Assignment
+# Daedalus — SpaceMolt Seven-Day MAS Assignment
 
 Read the PDF assignment first. This starter contains **protocol demonstrations, not the MAS solution**. You must implement your own coordinator, resource agent, trading agent, real SpaceMolt MCP actions, persistent recovery, and two-pilot strategy.
 
