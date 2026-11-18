@@ -1,0 +1,18 @@
+{
+  "pilots": ["AI-26-Daedalus-A", "AI-26-Daedalus-B"],
+  "mcp_url": "https://game.spacemolt.com/mcp/v2",
+  "llm_model": "openai/gpt-oss-20b",
+  "miner_url": "http://127.0.0.1:9101",
+  "trader_url": "http://127.0.0.1:9102",
+  "home_station": "grand_exchange_station",
+  "home_belt": "commerce_fields",
+  "min_fuel_to_travel": 15,
+  "refuel_below_fraction": 0.35,
+  "max_spend_per_refuel": 400,
+  "group_spend_cap": 1200,
+  "group_distance_cap_au": 1200,
+  "allow_jumps": false,
+  "max_mine_cycles_per_task": 12,
+  "mine_stall_limit": 4,
+  "llm_soft_request_cap": 270
+}

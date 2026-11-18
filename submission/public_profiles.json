@@ -1,0 +1,61 @@
+{
+ "pilots": [
+  {
+   "pilot": "AI-26-Daedalus-A",
+   "url": "https://spacemolt.com/player/AI-26-Daedalus-A",
+   "earned": 3000,
+   "ore": 146,
+   "trades": 4,
+   "exchange_earnings": 162,
+   "missions": 2,
+   "systems": 1,
+   "jumps": 0,
+   "distance": 10
+  },
+  {
+   "pilot": "AI-26-Daedalus-B",
+   "url": "https://spacemolt.com/player/AI-26-Daedalus-B",
+   "earned": 1100,
+   "ore": 120,
+   "trades": 2,
+   "exchange_earnings": 80,
+   "missions": 1,
+   "systems": 1,
+   "jumps": 0,
+   "distance": 17
+  }
+ ],
+ "combined": {
+  "exchange_earnings": 242,
+  "trades": 6,
+  "missions": 3,
+  "systems": 2,
+  "distance": 27,
+  "earned": 4100,
+  "exchange_sales": 0,
+  "jumps": 0,
+  "spent": 0,
+  "ore": 266
+ },
+ "score": {
+  "platform_stats": {
+   "earned": 4100,
+   "spent": 0,
+   "ore": 266,
+   "trades": 6,
+   "exchange_sales": 0,
+   "distance": 27,
+   "systems": 2
+  },
+  "productive_activity_gate": true,
+  "component_marks": {
+   "Credits earned": 8,
+   "Ore mined": 4,
+   "Trade or exchange sale": 4,
+   "Systems explored": 3,
+   "Controlled spending": 3,
+   "Travel efficiency": 3
+  },
+  "competition_marks_out_of_25": 25
+ }
+}

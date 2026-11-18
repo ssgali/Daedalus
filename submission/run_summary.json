@@ -1,0 +1,164 @@
+{
+ "window": [
+  "2026-11-18T15:19:08.813389+00:00",
+  "2026-11-18T17:06:06.869005+00:00"
+ ],
+ "event_counts": {
+  "mcp.action": 510,
+  "a2a.task_received": 84,
+  "coordinator.decision": 83,
+  "a2a.delegate": 83,
+  "a2a.task_finished": 74,
+  "a2a.result": 74,
+  "mcp.initialized": 50,
+  "mcp.login": 50,
+  "ratelimit.waited": 47,
+  "decision": 34,
+  "llm.call": 26,
+  "a2a.server_start": 21,
+  "mcp.transport_error": 19,
+  "runtime.session_start": 15,
+  "baseline.step": 14,
+  "baseline.result": 14,
+  "runtime.session_stop": 13,
+  "coordinator.pilot_loop_end": 11,
+  "coordinator.start": 10,
+  "recovery.task_interrupted": 8,
+  "coordinator.stop": 6,
+  "baseline.idle": 5,
+  "mcp.reconnect": 4,
+  "coordinator.interrupted": 4,
+  "coordinator.idle": 4
+ },
+ "game_actions": {
+  "mine": 454,
+  "undock": 8,
+  "travel": 16,
+  "dock": 8,
+  "complete_mission": 6,
+  "accept_mission": 2,
+  "sell": 7,
+  "create_sell_order": 9
+ },
+ "game_action_failures": {
+  "mine:depleted": 122
+ },
+ "ore_mined_by_type (from server confirmations)": {
+  "Iron Ore": 77,
+  "Trade Crystal": 132,
+  "Nickel Ore": 14,
+  "Copper Ore": 92,
+  "Silicon Ore": 17
+ },
+ "mas_vs_baseline": {
+  "mas": {
+   "decisions_llm": 26,
+   "tasks": 74,
+   "task_failures": 2,
+   "game_actions": 449,
+   "ore_units": 290,
+   "recovery_events": 16,
+   "missions_completed": 6,
+   "sales": 6,
+   "decisions_rule": 8
+  },
+  "baseline": {
+   "game_actions": 61,
+   "ore_units": 42,
+   "tasks": 14,
+   "sales": 1
+  }
+ },
+ "llm_budget": {
+  "requests": 27,
+  "tokens": 25990,
+  "requests_last_60s": 0,
+  "caps": {
+   "requests": 300,
+   "tokens": 250000,
+   "per_60s": 2
+  }
+ },
+ "store": {
+  "tasks_by_status": {
+   "done": 85,
+   "failed": 3,
+   "interrupted": 9
+  },
+  "tasks_by_kind": {
+   "accept_missions": 3,
+   "complete_missions": 6,
+   "dock": 8,
+   "list_items": 9,
+   "mine": 47,
+   "sell": 24
+  },
+  "actions": {
+   "accept_mission:done": 2,
+   "complete_mission:done": 7,
+   "create_sell_order:done": 9,
+   "sell:done": 7
+  },
+  "decisions": {
+   "market_assessment:llm": 7,
+   "market_assessment:rule": 1,
+   "market_listing:llm": 5,
+   "market_listing:rule": 1,
+   "mission_selection:llm": 3,
+   "recovery:llm": 1,
+   "strategy:llm": 10
+  },
+  "completed_missions": 7
+ },
+ "completed_missions": [
+  {
+   "mission_id": "a6539f56866d4ff462393bf28e73b8cb",
+   "pilot": "AI-26-Daedalus-B",
+   "name": "First Cargo",
+   "reward": 1000,
+   "completed_by_task": "B-0014-complete_missions-18544"
+  },
+  {
+   "mission_id": "fb8deff419b0631bf8e6bef986fbc687",
+   "pilot": "AI-26-Daedalus-A",
+   "name": "Copper Requisition",
+   "reward": 1800,
+   "completed_by_task": "A-0018-complete_missions-19244"
+  },
+  {
+   "mission_id": "41e66cdc23396cc8bbb81c92ffa86a8b",
+   "pilot": "AI-26-Daedalus-A",
+   "name": "Market Participation: Selling",
+   "reward": 1000,
+   "completed_by_task": "A-0020-complete_missions-19294"
+  },
+  {
+   "mission_id": "0fd558bf2b1dee8834db146cad77ebbd",
+   "pilot": "AI-26-Daedalus-A",
+   "name": "Iron Supply Run",
+   "reward": 1500,
+   "completed_by_task": "A-0036-complete_missions-20639"
+  },
+  {
+   "mission_id": "c9a98778bb0dea92176b11272c8ee68e",
+   "pilot": "AI-26-Daedalus-A",
+   "name": "First Cargo",
+   "reward": 1000,
+   "completed_by_task": "A-0036-complete_missions-20639"
+  },
+  {
+   "mission_id": "2a87a2d98b571e9f6a6b3c08e4782c30",
+   "pilot": "AI-26-Daedalus-B",
+   "name": "Market Participation: Selling",
+   "reward": 1000,
+   "completed_by_task": "B-0042-complete_missions-20713"
+  },
+  {
+   "mission_id": "e10765aaaa9c429d64414047e1016a30",
+   "pilot": "AI-26-Daedalus-B",
+   "name": "Iron Supply Run",
+   "reward": 1500,
+   "completed_by_task": "B-0048-complete_missions-21055"
+  }
+ ]
+}

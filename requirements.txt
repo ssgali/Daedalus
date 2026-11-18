@@ -1,12 +1,13 @@
-# MCP 2.3.0 and Groq 1.7.0 were directly verified on instructor Windows PC.
-# The exact A2A SDK version used in the successful instructor test was not captured.
-# The compatible A2A v1 API range is therefore constrained, not asserted as exact-pin tested.
+# Exact versions the Daedalus MAS was developed and run with (Python 3.11).
+# MCP 2.3.0 and Groq 1.7.0 are the instructor-verified versions; a2a-sdk 1.3.1 is the v1 API we tested.
 mcp==2.3.0
 groq==1.7.0
-a2a-sdk>=1.0,<2.0
-pydantic>=2.14,<3
-requests>=2.31,<3
-keyring>=24,<27
-uvicorn>=0.30,<1
-starlette>=0.40,<2
-httpx>=0.27,<1
+a2a-sdk==1.3.1
+pydantic==2.14.3
+requests==2.34.2
+keyring==25.7.0
+uvicorn==0.54.0
+starlette==1.10.0
+httpx==0.28.1
+# httpx2 is the HTTP client used by mcp 2.3.0; Daedalus passes its own instance to add the fleet rate limiter.
+httpx2==2.16.2
